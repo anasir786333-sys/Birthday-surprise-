@@ -1,0 +1,8 @@
+
+body{margin:0;font-family:Arial;color:white;text-align:center}
+.container{padding:40px 20px}
+button{padding:15px 25px;border:none;border-radius:25px;font-size:16px;background:pink}
+.page1{background:linear-gradient(#ff9a9e,#fad0c4)}
+.page2{background:linear-gradient(#a18cd1,#fbc2eb)}
+.page3{background:linear-gradient(#ff758c,#ff7eb3)}
+#countdown{font-size:24px;margin:20px}
